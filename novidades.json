@@ -1,0 +1,3959 @@
+{
+  "version": 1,
+  "channel": "@divulgacaodiversa",
+  "generatedAt": "2026-12-11T16:48:23.170Z",
+  "items": [
+    {
+      "id": "tg-3",
+      "title": "À Beira do Colapso",
+      "type": "filme",
+      "poster": "data/posters/2.jpg",
+      "posterFile": "data/posters/2.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-3-2",
+      "title": "Cara-de-Barro",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-3",
+      "title": "Garotas Não Choram",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-4",
+      "title": "Pele de Vidro",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-5",
+      "title": "Viva Marília",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-6",
+      "title": "Zona Zero",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-7",
+      "title": "100 Coisas",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-8",
+      "title": "303",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-9",
+      "title": "A Baleia Mágica",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-10",
+      "title": "A Caça",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-11",
+      "title": "A Casa das Sete Vampiras",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-12",
+      "title": "A Escolha de Natal",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-13",
+      "title": "A Mudança Está no Ar",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-14",
+      "title": "A Vida é Dura: A História de Dewey Cox",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-15",
+      "title": "Amores Artificiais",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-16",
+      "title": "As Aventuras de Fujiwara Manchester: O Filme",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-17",
+      "title": "As Aventuras de Panda e seus Amigos",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-18",
+      "title": "As Faces de Ali",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-19",
+      "title": "As Três",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-20",
+      "title": "As três chamas",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-21",
+      "title": "Betinho - A Esperança Equilibrista",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-22",
+      "title": "Bloco dos Corações Valentes",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-23",
+      "title": "Brasa",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-24",
+      "title": "Brizola",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-25",
+      "title": "Circo Esperança",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-26",
+      "title": "Corpo São",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-27",
+      "title": "Crucificação",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-28",
+      "title": "Dás um Banho, Zé Perri",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-29",
+      "title": "Descobertas de Natal",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-30",
+      "title": "Educação Presente para o Futuro",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-31",
+      "title": "Emma: Uma Menina de Fé",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-32",
+      "title": "Escola de Papai Noel",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-33",
+      "title": "Espetáculo na Chuva",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-34",
+      "title": "Eu Faço Loucuras por Você",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-35",
+      "title": "Eu Não Me Calo",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-36",
+      "title": "Fixação",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-37",
+      "title": "Floresta Sombria - O Mal Nunca Dorme",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-38",
+      "title": "Geração Alpha",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-39",
+      "title": "Gorete Canivete",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-40",
+      "title": "Lagoa do Nado - A festa de um parque",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-41",
+      "title": "Lavanda",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-42",
+      "title": "Mate Lunático",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-43",
+      "title": "Menino de Areia",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-44",
+      "title": "Meu Nome É Maalum",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-45",
+      "title": "Meus Santos Saúdam Teus Santos",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-46",
+      "title": "Morte, Vida e Sorte",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-47",
+      "title": "Mostra Reverbo - A Revolução do Afeto Através da Canção",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-48",
+      "title": "Mundo 1",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-49",
+      "title": "Não me Deixe em Casa",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-50",
+      "title": "Não me Mande Flores",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-51",
+      "title": "Nazaré: Do Verde Ao Barro",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-52",
+      "title": "Ninguém Nunca Vai Te Amar Como Eu Te Amo",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-53",
+      "title": "O  império de um navegador",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-54",
+      "title": "O Cemitério do Parque da Luz",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-55",
+      "title": "O Colecionador de Sacis",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-56",
+      "title": "O Mistério de Hailey Dean: Morto em Serviço",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-57",
+      "title": "O Monstro do Pântano do Sul",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-58",
+      "title": "O Seguidor",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-59",
+      "title": "O último Andar",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-60",
+      "title": "Os Finais de Domingos",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-61",
+      "title": "Paisagem Concreta",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-62",
+      "title": "Pé de Cabra",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-63",
+      "title": "Pistolino e o Filme que não Acaba Nunca",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-64",
+      "title": "Primeiro Batalhão",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-65",
+      "title": "Sapato 36",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-66",
+      "title": "Sebastiana",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-67",
+      "title": "Sem Corda, Sem Abadá e Sem Vergonha",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-68",
+      "title": "Super-Heróis",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-69",
+      "title": "Super-Heróis e Outras Histórias",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-70",
+      "title": "Tank Girl - Detonando o Futuro",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-71",
+      "title": "Terra Revolta",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-72",
+      "title": "Território do Cocar",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-73",
+      "title": "Um Presente Inesperado",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-74",
+      "title": "Uma Equipe Muito Especial",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-75",
+      "title": "Vão das Almas",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-76",
+      "title": "As Aventuras de Tita.",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-77",
+      "title": "Cirurgiões no Limite da Vida",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-78",
+      "title": "Família por Escolha",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-79",
+      "title": "Minha Nada Mole Vida",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-80",
+      "title": "OVNI",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-81",
+      "title": "Plein",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-82",
+      "title": "Positivo, é Seu",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-83",
+      "title": "Segunda Dama",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-84",
+      "title": "Sócrates Brasileiro",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-85",
+      "title": "A Vingança do Casamento Perfeito",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-86",
+      "title": "Gift",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-87",
+      "title": "Joia Sagrada",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-88",
+      "title": "Meu Secretário Perfeito",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-89",
+      "title": "O Novato Renascido",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-90",
+      "title": "Dot",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-91",
+      "title": "A Idade Dourada (S04E06)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-92",
+      "title": "Blue Box (S02E09)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-93",
+      "title": "Charmed: Jovens Bruxas (S04E22, S05E22-E23)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-94",
+      "title": "Chef de Alto Nível (S02E13-E14)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-95",
+      "title": "Chicago Fire (S15E06)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-96",
+      "title": "Chicago Med (S12E06)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-97",
+      "title": "Chicago P.D. (S14E06)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-98",
+      "title": "Cidade de Deus: A Luta Não Para (S02E05)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-99",
+      "title": "Delegado (S01E06)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-100",
+      "title": "Designing Women (S02E01-E22)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-101",
+      "title": "Fool in love (S01E14)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-102",
+      "title": "Greys Anatomy (S23E03)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-103",
+      "title": "Kamen Rider MY-TH (S01E13)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-104",
+      "title": "Marshals: Uma História de Yellowstone (S02E09)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-105",
+      "title": "Miraculous: As Aventuras de Ladybug (S07E07)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-106",
+      "title": "O Instituto (S02E05)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-107",
+      "title": "Os Jovens Titãs em Ação (S09E01-E52)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-108",
+      "title": "Presente (S01E04)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-109",
+      "title": "Segurança Nacional (S01E03)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-110",
+      "title": "The Chosen: Os Escolhidos (S06E06)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-111",
+      "title": "Tracker (S04E04-E05)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-112",
+      "title": "Tromba Trem (S02E01-E13, S03E01-E26)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-113",
+      "title": "West Wing: Nos Bastidores do Poder (S02E01-E22, S03E01-E21)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-114",
+      "title": "A Promessa (S04E71-E80)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-115",
+      "title": "Lá na Minha Terra (S01E22-E23)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-116",
+      "title": "Por Você (S01E95-E96)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-117",
+      "title": "Quem Ama Cuida (S01E171-E172)",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-3-118",
+      "title": "A Mentira Perfeita (S01E12)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 3,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-4",
+      "title": "Aoashi (S02E07)",
+      "type": "serie",
+      "poster": "data/posters/5.jpg",
+      "posterFile": "data/posters/5.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 4,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-4-2",
+      "title": "Black Clover (S02E10) [L]",
+      "type": "serie",
+      "poster": "data/posters/6.jpg",
+      "posterFile": "data/posters/6.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 4,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-4-3",
+      "title": "Dragon Ball Super: Beerus (S01E09) [L]",
+      "type": "anime",
+      "poster": "data/posters/7.jpg",
+      "posterFile": "data/posters/7.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 4,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-4-4",
+      "title": "Firefly Wedding (S01E06)",
+      "type": "serie",
+      "poster": "data/posters/8.jpg",
+      "posterFile": "data/posters/8.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 4,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-4-5",
+      "title": "Os Sete Cavaleiros do Reino Marronnier (S01E10)",
+      "type": "serie",
+      "poster": "data/posters/9.jpg",
+      "posterFile": "data/posters/9.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 4,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-4-6",
+      "title": "Overgeared (S01E11)",
+      "type": "serie",
+      "poster": "data/posters/10.jpg",
+      "posterFile": "data/posters/10.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 4,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-4-7",
+      "title": "Ranma1/2 (S03E10)",
+      "type": "serie",
+      "poster": "data/posters/11.jpg",
+      "posterFile": "data/posters/11.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 4,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-4-8",
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! (S01E10)",
+      "type": "serie",
+      "poster": "data/posters/12.jpg",
+      "posterFile": "data/posters/12.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 4,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-4-9",
+      "title": "TANK CHAIR (S01E10)",
+      "type": "serie",
+      "poster": "data/posters/13.jpg",
+      "posterFile": "data/posters/13.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 4,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-4-10",
+      "title": "The Exiled Heavy Knight Knows How to Game the System (S01E09-E13)",
+      "type": "serie",
+      "poster": "data/posters/14.jpg",
+      "posterFile": "data/posters/14.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 4,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-4-11",
+      "title": "Tokyo Revengers (S04E09)",
+      "type": "serie",
+      "poster": "data/posters/15.jpg",
+      "posterFile": "data/posters/15.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 4,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-4-12",
+      "title": "Tougen Anki (S02E07)",
+      "type": "serie",
+      "poster": "data/posters/16.jpg",
+      "posterFile": "data/posters/16.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 4,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-4-13",
+      "title": "Uncle’s Obsession with Cute Things (S01E07)",
+      "type": "serie",
+      "poster": "data/posters/17.jpg",
+      "posterFile": "data/posters/17.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 4,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-4-14",
+      "title": "Programas de TV Atualizados",
+      "type": "outro",
+      "poster": "data/posters/18.jpg",
+      "posterFile": "data/posters/18.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 4,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-4-15",
+      "title": "Chefs de Alto Nível com Gordon Ramsay (S05E11-E12)",
+      "type": "serie",
+      "poster": "data/posters/19.jpg",
+      "posterFile": "data/posters/19.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 4,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-4-16",
+      "title": "Cozinha de Alto Nível (S02E05-E06)",
+      "type": "serie",
+      "poster": "data/posters/20.jpg",
+      "posterFile": "data/posters/20.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 4,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-4-17",
+      "title": "The Voice Brasil (S14E13)",
+      "type": "serie",
+      "poster": "data/posters/21.jpg",
+      "posterFile": "data/posters/21.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 4,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-4-18",
+      "title": "Voz da Consciência (S03E05)",
+      "type": "serie",
+      "poster": "data/posters/22.jpg",
+      "posterFile": "data/posters/22.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 4,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-37",
+      "title": "A Carne é Fraca",
+      "type": "filme",
+      "poster": "data/posters/24.jpg",
+      "posterFile": "data/posters/24.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-37-2",
+      "title": "A Divina Comédia: Inferno",
+      "type": "filme",
+      "poster": "data/posters/25.jpg",
+      "posterFile": "data/posters/25.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-37-3",
+      "title": "Como Roubar um Banco",
+      "type": "filme",
+      "poster": "data/posters/26.jpg",
+      "posterFile": "data/posters/26.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-37-4",
+      "title": "Eu Ainda Existo",
+      "type": "filme",
+      "poster": "data/posters/27.jpg",
+      "posterFile": "data/posters/27.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-37-5",
+      "title": "Eu Vi Ele",
+      "type": "filme",
+      "poster": "data/posters/28.jpg",
+      "posterFile": "data/posters/28.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-37-6",
+      "title": "O Doce Sal dos Seus Fadigosos Lábios",
+      "type": "filme",
+      "poster": "data/posters/29.jpg",
+      "posterFile": "data/posters/29.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-37-7",
+      "title": "O Maior Redator de Discursos do Mundo",
+      "type": "filme",
+      "poster": "data/posters/30.jpg",
+      "posterFile": "data/posters/30.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-37-8",
+      "title": "100 Controle",
+      "type": "filme",
+      "poster": "data/posters/31.jpg",
+      "posterFile": "data/posters/31.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-37-9",
+      "title": "55 Passos",
+      "type": "filme",
+      "poster": "data/posters/32.jpg",
+      "posterFile": "data/posters/32.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-37-10",
+      "title": "A Acusada",
+      "type": "filme",
+      "poster": "data/posters/33.jpg",
+      "posterFile": "data/posters/33.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-37-11",
+      "title": "A Divina Comédia",
+      "type": "filme",
+      "poster": "data/posters/34.jpg",
+      "posterFile": "data/posters/34.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-37-12",
+      "title": "A Noa - A Nova Onda Apocalipse",
+      "type": "filme",
+      "poster": "data/posters/35.jpg",
+      "posterFile": "data/posters/35.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-37-13",
+      "title": "A quem interessar possa, Esta vida invertida",
+      "type": "filme",
+      "poster": "data/posters/36.jpg",
+      "posterFile": "data/posters/36.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-37-14",
+      "title": "A Tribo do Reggae: A Era do Ritmo no Maranhão",
+      "type": "filme",
+      "poster": "data/posters/23.jpg",
+      "posterFile": "data/posters/23.jpg",
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-37-15",
+      "title": "Ainda Que Eu Ande Pelo Vale da Sombra da Morte",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-16",
+      "title": "Aqueles Que Se Vão",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-17",
+      "title": "As Mais Incríveis Aventuras de Pernalonga e Sua Turma",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-18",
+      "title": "As Melhores",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-19",
+      "title": "Blur - Em Busca de Sentidos",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-20",
+      "title": "Cadafalso",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-21",
+      "title": "Cat Pack: Um Evento Exclusivo da Patrulha Canina",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-22",
+      "title": "Ciência da Resistência",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-23",
+      "title": "Drops From Hell",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-24",
+      "title": "Entre Nós",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-25",
+      "title": "Eu Vi Azul",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-26",
+      "title": "Frida Kahlo",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-27",
+      "title": "Futebóis",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-28",
+      "title": "Inspetor Gallo e o Rapto da Garota de Sanja City",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-29",
+      "title": "Invasão Terrorista",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-30",
+      "title": "Javyju - Bom Dia",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-31",
+      "title": "Jezabel",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-32",
+      "title": "John McAfee: Gênio, Polêmico e Fugitivo",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-33",
+      "title": "Juzé",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-34",
+      "title": "Marcatti",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-35",
+      "title": "Meia-Noite na Floresta",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-36",
+      "title": "Menos que Nada",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-37",
+      "title": "Misstake",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-38",
+      "title": "Monumental! O Restauro de um Símbolo",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-39",
+      "title": "Na Asa do Vento",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-40",
+      "title": "NaLua",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-41",
+      "title": "Noz Pecã",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-42",
+      "title": "O Coelho da Páscoa está Chegando",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-43",
+      "title": "O Menino Monstro",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-44",
+      "title": "O Ouro do Mal",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-45",
+      "title": "O Que Fica",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-46",
+      "title": "O Que Veio do Décimo Andar",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-47",
+      "title": "O Vale da Sombras da Morte",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-48",
+      "title": "Psico SA",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-49",
+      "title": "Reencontro Ancestral",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-50",
+      "title": "Risco Absoluto",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-51",
+      "title": "Suprema",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-52",
+      "title": "Tormenta",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-53",
+      "title": "Três Canções Para Benazir",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-54",
+      "title": "Utopia e Barbárie",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-55",
+      "title": "Vale das Bonecas",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-56",
+      "title": "Vozes do talian",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-57",
+      "title": "A Casa Mágica da Gabby: Um Natal Gatástico",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-58",
+      "title": "Eternally Yours",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-59",
+      "title": "Flores e Esperança",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-60",
+      "title": "Lov3",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-61",
+      "title": "NCIS: New York",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-62",
+      "title": "Os Profes",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-63",
+      "title": "Rauls",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-64",
+      "title": "Rebelião",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-65",
+      "title": "The Elite: Army Rangers",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-66",
+      "title": "Lil Kev",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-67",
+      "title": "Schwarzes Marken",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-68",
+      "title": "Programa de TV Adicionado",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-69",
+      "title": "Sam e Colby: Investigadores Paranormais",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-70",
+      "title": "9-1-1: Nashville (S02E01-E04)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-71",
+      "title": "A Lei de Alicia (S01E11-E20)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-72",
+      "title": "As Cheerleaders do Dallas Cowboys (S03E01-E07)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-73",
+      "title": "Avisa Lá Que Eu Vou (S05E09)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-74",
+      "title": "Bad Monkey (S02E02)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-75",
+      "title": "Febre do Ouro: Freddy Dodge ao Resgate (S06E10)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-76",
+      "title": "Final Feliz (S01E25-E30)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-77",
+      "title": "Fool in love (S01E15-E16)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-78",
+      "title": "Lei & Ordem (S26E06)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-79",
+      "title": "Lei & Ordem: Unidade de Vítimas Especiais (S28E06)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-80",
+      "title": "Lei e Ordem Toronto: Intenção Criminal (S02E06)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-81",
+      "title": "Maxton Hall - O mundo entre nós (S03E01-E02)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-82",
+      "title": "Minami Uma Advogada Extraordinária (S01E08)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-83",
+      "title": "Onde Está a Wanda? (S02E08)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-84",
+      "title": "Only Murders in the Building (S06E01-E02)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-85",
+      "title": "Princesa e Estrategista (S01E01-E40)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-86",
+      "title": "Stick (S02E07)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-87",
+      "title": "Sunset - Milha de Ouro (S10E01-E10)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-88",
+      "title": "Tyler Perry’s Ruthless (S06E11-E13)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-89",
+      "title": "Vila Madalena (S01E154-E155)",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-90",
+      "title": "Lá na Minha Terra (S01E24-E25)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-91",
+      "title": "Por Você (S01E97-E98)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-92",
+      "title": "Quem Ama Cuida (S01E173-E174)",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-93",
+      "title": "Programas de TV Atualizados",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-94",
+      "title": "Aeroporto: Área Restrita (S08E09-E10)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-95",
+      "title": "Chefs de Alto Nível com Gordon Ramsay (S01E01-E11)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-96",
+      "title": "Dinastias (S02E06)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-97",
+      "title": "Entre Fãs - Com Tiago Abravanel (S01E03)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-37-98",
+      "title": "Germany Shore (S06E03)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-10T02:10:28.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 37,
+        "date": "2026-12-10T02:10:28.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-38",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/38.jpg",
+      "posterFile": "data/posters/38.jpg",
+      "postedAt": "2026-12-10T23:29:50.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 38,
+        "date": "2026-12-10T23:29:50.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-39",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/39.jpg",
+      "posterFile": "data/posters/39.jpg",
+      "postedAt": "2026-12-10T23:29:50.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 39,
+        "date": "2026-12-10T23:29:50.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-40",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/40.jpg",
+      "posterFile": "data/posters/40.jpg",
+      "postedAt": "2026-12-10T23:29:50.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 40,
+        "date": "2026-12-10T23:29:50.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-41",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/41.jpg",
+      "posterFile": "data/posters/41.jpg",
+      "postedAt": "2026-12-10T23:29:50.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 41,
+        "date": "2026-12-10T23:29:50.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-42",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/42.jpg",
+      "posterFile": "data/posters/42.jpg",
+      "postedAt": "2026-12-10T23:29:50.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 42,
+        "date": "2026-12-10T23:29:50.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-43",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/43.jpg",
+      "posterFile": "data/posters/43.jpg",
+      "postedAt": "2026-12-10T23:29:50.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 43,
+        "date": "2026-12-10T23:29:50.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-44",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/44.jpg",
+      "posterFile": "data/posters/44.jpg",
+      "postedAt": "2026-12-10T23:29:50.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 44,
+        "date": "2026-12-10T23:29:50.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-45",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/45.jpg",
+      "posterFile": "data/posters/45.jpg",
+      "postedAt": "2026-12-10T23:29:50.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 45,
+        "date": "2026-12-10T23:29:50.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-46",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/46.jpg",
+      "posterFile": "data/posters/46.jpg",
+      "postedAt": "2026-12-10T23:29:50.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 46,
+        "date": "2026-12-10T23:29:50.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-47",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/47.jpg",
+      "posterFile": "data/posters/47.jpg",
+      "postedAt": "2026-12-10T23:29:50.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 47,
+        "date": "2026-12-10T23:29:50.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-48",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/48.jpg",
+      "posterFile": "data/posters/48.jpg",
+      "postedAt": "2026-12-10T23:29:50.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 48,
+        "date": "2026-12-10T23:29:50.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-49",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/49.jpg",
+      "posterFile": "data/posters/49.jpg",
+      "postedAt": "2026-12-10T23:29:50.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 49,
+        "date": "2026-12-10T23:29:50.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-50",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/50.jpg",
+      "posterFile": "data/posters/50.jpg",
+      "postedAt": "2026-12-10T23:29:50.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 50,
+        "date": "2026-12-10T23:29:50.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    }
+  ]
+}
