@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-12T06:11:51.727Z",
+  "generatedAt": "2026-12-12T06:11:55.492Z",
   "items": [
     {
       "id": "tg-3",
@@ -6607,6 +6607,358 @@
       "source": {
         "messageId": 62,
         "date": "2026-12-11T19:27:08.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-63",
+      "title": "TOP 10 Filmes Mais Assistidos Da Semana (04/12 - 11/12)",
+      "type": "filme",
+      "poster": "data/posters/64.jpg",
+      "posterFile": "data/posters/64.jpg",
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-63-2",
+      "title": "Hope: O Primeiro Impacto",
+      "type": "filme",
+      "poster": "data/posters/65.jpg",
+      "posterFile": "data/posters/65.jpg",
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-63-3",
+      "title": "Missão Resgate de Natal",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-63-4",
+      "title": "Cara-de-Barro",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-63-5",
+      "title": "4️⃣ Forjado na Guerra",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-63-6",
+      "title": "5️⃣ Ponto Sem Retorno",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-63-7",
+      "title": "6️⃣ Segurança em Risco",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-63-8",
+      "title": "7️⃣ Zona Zero",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-63-9",
+      "title": "8️⃣ O Criadouro",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-63-10",
+      "title": "9️⃣ Street Fighter",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-63-11",
+      "title": "A Profecia de um Guerreiro",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-63-12",
+      "title": "TOP 10 Séries Mais Assistidas Da Semana (04/12 - 11/12)",
+      "type": "serie",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-63-13",
+      "title": "The Chosen: Os Escolhidos",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-63-14",
+      "title": "Rauls",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-63-15",
+      "title": "Cidade de Deus: A Luta Não Para",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-63-16",
+      "title": "4️⃣ Tulsa King",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-63-17",
+      "title": "5️⃣ Greys Anatomy",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-63-18",
+      "title": "6️⃣ Arcanjo Renegado",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-63-19",
+      "title": "7️⃣ Percy Jackson e os Olimpianos",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-63-20",
+      "title": "8️⃣ Ilhados com a Sogra",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-63-21",
+      "title": "9️⃣ O Mentalista",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-63-22",
+      "title": "Quem Ama Cuida",
+      "type": "filme",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 63,
+        "date": "2026-12-12T03:00:10.000Z"
       },
       "confidence": "baixa",
       "match": "titulo-so"
