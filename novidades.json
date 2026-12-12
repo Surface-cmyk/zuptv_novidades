@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-12T09:28:23.226Z",
+  "generatedAt": "2026-12-12T09:28:26.826Z",
   "items": [
     {
       "id": "tg-3",
@@ -7278,6 +7278,54 @@
       "validityHours": null,
       "source": {
         "messageId": 98,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-99",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/99.jpg",
+      "posterFile": "data/posters/99.jpg",
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 99,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-100",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/100.jpg",
+      "posterFile": "data/posters/100.jpg",
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 100,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-101",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/101.jpg",
+      "posterFile": "data/posters/101.jpg",
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 101,
         "date": "2026-12-12T03:00:10.000Z"
       },
       "confidence": "baixa",
