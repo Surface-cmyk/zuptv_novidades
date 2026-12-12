@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-12T06:11:55.492Z",
+  "generatedAt": "2026-12-12T06:12:00.699Z",
   "items": [
     {
       "id": "tg-3",
@@ -6647,8 +6647,8 @@
       "id": "tg-63-3",
       "title": "Missão Resgate de Natal",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/66.jpg",
+      "posterFile": "data/posters/66.jpg",
       "postedAt": "2026-12-12T03:00:10.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -6656,15 +6656,15 @@
         "messageId": 63,
         "date": "2026-12-12T03:00:10.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-63-4",
       "title": "Cara-de-Barro",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/67.jpg",
+      "posterFile": "data/posters/67.jpg",
       "postedAt": "2026-12-12T03:00:10.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -6672,15 +6672,15 @@
         "messageId": 63,
         "date": "2026-12-12T03:00:10.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-63-5",
       "title": "4️⃣ Forjado na Guerra",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/68.jpg",
+      "posterFile": "data/posters/68.jpg",
       "postedAt": "2026-12-12T03:00:10.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -6688,15 +6688,15 @@
         "messageId": 63,
         "date": "2026-12-12T03:00:10.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-63-6",
       "title": "5️⃣ Ponto Sem Retorno",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/69.jpg",
+      "posterFile": "data/posters/69.jpg",
       "postedAt": "2026-12-12T03:00:10.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -6704,15 +6704,15 @@
         "messageId": 63,
         "date": "2026-12-12T03:00:10.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-63-7",
       "title": "6️⃣ Segurança em Risco",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/70.jpg",
+      "posterFile": "data/posters/70.jpg",
       "postedAt": "2026-12-12T03:00:10.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -6720,15 +6720,15 @@
         "messageId": 63,
         "date": "2026-12-12T03:00:10.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-63-8",
       "title": "7️⃣ Zona Zero",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/71.jpg",
+      "posterFile": "data/posters/71.jpg",
       "postedAt": "2026-12-12T03:00:10.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -6736,8 +6736,8 @@
         "messageId": 63,
         "date": "2026-12-12T03:00:10.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-63-9",
