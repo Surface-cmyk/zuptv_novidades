@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-12T09:28:16.003Z",
+  "generatedAt": "2026-12-12T09:28:20.338Z",
   "items": [
     {
       "id": "tg-3",
@@ -7166,6 +7166,70 @@
       "validityHours": null,
       "source": {
         "messageId": 91,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-92",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/92.jpg",
+      "posterFile": "data/posters/92.jpg",
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 92,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-93",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/93.jpg",
+      "posterFile": "data/posters/93.jpg",
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 93,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-94",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/94.jpg",
+      "posterFile": "data/posters/94.jpg",
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 94,
+        "date": "2026-12-12T03:00:10.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-95",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/95.jpg",
+      "posterFile": "data/posters/95.jpg",
+      "postedAt": "2026-12-12T03:00:10.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 95,
         "date": "2026-12-12T03:00:10.000Z"
       },
       "confidence": "baixa",
