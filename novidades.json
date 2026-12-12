@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-12T06:12:03.744Z",
+  "generatedAt": "2026-12-12T09:27:59.643Z",
   "items": [
     {
       "id": "tg-3",
@@ -6791,8 +6791,8 @@
       "id": "tg-63-12",
       "title": "TOP 10 Séries Mais Assistidas Da Semana (04/12 - 11/12)",
       "type": "serie",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/75.jpg",
+      "posterFile": "data/posters/75.jpg",
       "postedAt": "2026-12-12T03:00:10.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -6800,15 +6800,15 @@
         "messageId": 63,
         "date": "2026-12-12T03:00:10.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-63-13",
       "title": "The Chosen: Os Escolhidos",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/76.jpg",
+      "posterFile": "data/posters/76.jpg",
       "postedAt": "2026-12-12T03:00:10.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -6816,15 +6816,15 @@
         "messageId": 63,
         "date": "2026-12-12T03:00:10.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-63-14",
       "title": "Rauls",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/77.jpg",
+      "posterFile": "data/posters/77.jpg",
       "postedAt": "2026-12-12T03:00:10.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -6832,15 +6832,15 @@
         "messageId": 63,
         "date": "2026-12-12T03:00:10.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-63-15",
       "title": "Cidade de Deus: A Luta Não Para",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/78.jpg",
+      "posterFile": "data/posters/78.jpg",
       "postedAt": "2026-12-12T03:00:10.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -6848,8 +6848,8 @@
         "messageId": 63,
         "date": "2026-12-12T03:00:10.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-63-16",
