@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-12T06:12:00.699Z",
+  "generatedAt": "2026-12-12T06:12:03.744Z",
   "items": [
     {
       "id": "tg-3",
@@ -6743,8 +6743,8 @@
       "id": "tg-63-9",
       "title": "8️⃣ O Criadouro",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/72.jpg",
+      "posterFile": "data/posters/72.jpg",
       "postedAt": "2026-12-12T03:00:10.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -6752,15 +6752,15 @@
         "messageId": 63,
         "date": "2026-12-12T03:00:10.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-63-10",
       "title": "9️⃣ Street Fighter",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/73.jpg",
+      "posterFile": "data/posters/73.jpg",
       "postedAt": "2026-12-12T03:00:10.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -6768,15 +6768,15 @@
         "messageId": 63,
         "date": "2026-12-12T03:00:10.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-63-11",
       "title": "A Profecia de um Guerreiro",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/74.jpg",
+      "posterFile": "data/posters/74.jpg",
       "postedAt": "2026-12-12T03:00:10.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -6784,8 +6784,8 @@
         "messageId": 63,
         "date": "2026-12-12T03:00:10.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-63-12",
