@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-15T10:27:15.332Z",
+  "generatedAt": "2026-12-15T10:27:19.032Z",
   "items": [
     {
       "id": "tg-3",
@@ -9383,8 +9383,8 @@
       "id": "tg-117-4",
       "title": "Chicago Fire (S15E07)",
       "type": "serie",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/121.jpg",
+      "posterFile": "data/posters/121.jpg",
       "postedAt": "2026-12-15T10:27:12.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -9392,15 +9392,15 @@
         "messageId": 117,
         "date": "2026-12-15T10:27:12.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-117-5",
       "title": "Chicago Med (S12E07)",
       "type": "serie",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/122.jpg",
+      "posterFile": "data/posters/122.jpg",
       "postedAt": "2026-12-15T10:27:12.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -9408,15 +9408,15 @@
         "messageId": 117,
         "date": "2026-12-15T10:27:12.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-117-6",
       "title": "Chicago P.D. (S14E07)",
       "type": "serie",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/123.jpg",
+      "posterFile": "data/posters/123.jpg",
       "postedAt": "2026-12-15T10:27:12.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -9424,15 +9424,15 @@
         "messageId": 117,
         "date": "2026-12-15T10:27:12.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-117-7",
       "title": "Cidade de Deus: A Luta Não Para (S02E06)",
       "type": "serie",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/124.jpg",
+      "posterFile": "data/posters/124.jpg",
       "postedAt": "2026-12-15T10:27:12.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -9440,8 +9440,8 @@
         "messageId": 117,
         "date": "2026-12-15T10:27:12.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-117-8",
