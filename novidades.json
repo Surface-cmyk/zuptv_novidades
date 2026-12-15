@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-15T10:27:12.421Z",
+  "generatedAt": "2026-12-15T10:27:15.332Z",
   "items": [
     {
       "id": "tg-3",
@@ -9335,8 +9335,8 @@
       "id": "tg-117",
       "title": "A Idade Dourada (S04E07)",
       "type": "serie",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/118.jpg",
+      "posterFile": "data/posters/118.jpg",
       "postedAt": "2026-12-15T10:27:12.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -9344,15 +9344,15 @@
         "messageId": 117,
         "date": "2026-12-15T10:27:12.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-117-2",
       "title": "A Vingança de Yunchu (S01E06-E11)",
       "type": "serie",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/119.jpg",
+      "posterFile": "data/posters/119.jpg",
       "postedAt": "2026-12-15T10:27:12.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -9360,15 +9360,15 @@
         "messageId": 117,
         "date": "2026-12-15T10:27:12.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-117-3",
       "title": "Blue Box (S02E10)",
       "type": "serie",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/120.jpg",
+      "posterFile": "data/posters/120.jpg",
       "postedAt": "2026-12-15T10:27:12.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -9376,8 +9376,8 @@
         "messageId": 117,
         "date": "2026-12-15T10:27:12.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-117-4",
