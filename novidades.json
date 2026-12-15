@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-15T10:27:19.032Z",
+  "generatedAt": "2026-12-15T10:27:21.889Z",
   "items": [
     {
       "id": "tg-3",
@@ -9447,8 +9447,8 @@
       "id": "tg-117-8",
       "title": "Delegado (S01E07)",
       "type": "serie",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/125.jpg",
+      "posterFile": "data/posters/125.jpg",
       "postedAt": "2026-12-15T10:27:12.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -9456,15 +9456,15 @@
         "messageId": 117,
         "date": "2026-12-15T10:27:12.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-117-9",
       "title": "Designing Women (S03E01-E22)",
       "type": "serie",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/126.jpg",
+      "posterFile": "data/posters/126.jpg",
       "postedAt": "2026-12-15T10:27:12.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -9472,15 +9472,15 @@
         "messageId": 117,
         "date": "2026-12-15T10:27:12.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-117-10",
       "title": "Fantasmas (S06E03-E04)",
       "type": "serie",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/127.jpg",
+      "posterFile": "data/posters/127.jpg",
       "postedAt": "2026-12-15T10:27:12.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -9488,8 +9488,8 @@
         "messageId": 117,
         "date": "2026-12-15T10:27:12.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-117-11",
