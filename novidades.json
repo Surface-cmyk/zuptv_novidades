@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-15T10:27:21.889Z",
+  "generatedAt": "2026-12-15T10:32:23.377Z",
   "items": [
     {
       "id": "tg-3",
@@ -9495,8 +9495,8 @@
       "id": "tg-117-11",
       "title": "Final Feliz (S01E31-E36)",
       "type": "serie",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/128.jpg",
+      "posterFile": "data/posters/128.jpg",
       "postedAt": "2026-12-15T10:27:12.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -9504,15 +9504,15 @@
         "messageId": 117,
         "date": "2026-12-15T10:27:12.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-117-12",
       "title": "Fool in love (S01E17)",
       "type": "serie",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/129.jpg",
+      "posterFile": "data/posters/129.jpg",
       "postedAt": "2026-12-15T10:27:12.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -9520,8 +9520,8 @@
         "messageId": 117,
         "date": "2026-12-15T10:27:12.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-117-13",
