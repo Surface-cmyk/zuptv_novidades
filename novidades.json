@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-16T15:27:30.236Z",
+  "generatedAt": "2026-12-16T15:27:36.340Z",
   "items": [
     {
       "id": "tg-3",
@@ -8366,6 +8366,70 @@
       "validityHours": null,
       "source": {
         "messageId": 134,
+        "date": "2026-12-16T15:26:46.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-135",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/135.jpg",
+      "posterFile": "data/posters/135.jpg",
+      "postedAt": "2026-12-16T15:26:46.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 135,
+        "date": "2026-12-16T15:26:46.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-136",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/136.jpg",
+      "posterFile": "data/posters/136.jpg",
+      "postedAt": "2026-12-16T15:26:46.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 136,
+        "date": "2026-12-16T15:26:46.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-137",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/137.jpg",
+      "posterFile": "data/posters/137.jpg",
+      "postedAt": "2026-12-16T15:26:46.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 137,
+        "date": "2026-12-16T15:26:46.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-138",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/138.jpg",
+      "posterFile": "data/posters/138.jpg",
+      "postedAt": "2026-12-16T15:26:46.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 138,
         "date": "2026-12-16T15:26:46.000Z"
       },
       "confidence": "baixa",
