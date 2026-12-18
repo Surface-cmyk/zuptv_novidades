@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-18T03:48:39.084Z",
+  "generatedAt": "2026-12-18T03:48:43.549Z",
   "items": [
     {
       "id": "tg-3",
@@ -8823,8 +8823,8 @@
       "id": "tg-144-21",
       "title": "A Mulher que Eu Era",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/164.jpg",
+      "posterFile": "data/posters/164.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8832,15 +8832,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-22",
       "title": "A Primeira Pedra",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/165.jpg",
+      "posterFile": "data/posters/165.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8848,15 +8848,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-23",
       "title": "A ProCura Que Vai Chegar",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/166.jpg",
+      "posterFile": "data/posters/166.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8864,15 +8864,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-24",
       "title": "Amor Sangue Dor",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/167.jpg",
+      "posterFile": "data/posters/167.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8880,8 +8880,8 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-25",
