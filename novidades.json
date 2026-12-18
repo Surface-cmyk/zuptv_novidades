@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-18T03:48:16.781Z",
+  "generatedAt": "2026-12-18T03:48:21.743Z",
   "items": [
     {
       "id": "tg-3",
@@ -8519,8 +8519,8 @@
       "id": "tg-144-2",
       "title": "Hellcat",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/145.jpg",
+      "posterFile": "data/posters/145.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8528,15 +8528,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-3",
       "title": "Hershey",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/146.jpg",
+      "posterFile": "data/posters/146.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8544,15 +8544,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-4",
       "title": "Luta pelo Amanhã",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/147.jpg",
+      "posterFile": "data/posters/147.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8560,15 +8560,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-5",
       "title": "Motoqueiro",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/148.jpg",
+      "posterFile": "data/posters/148.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8576,8 +8576,8 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-6",
