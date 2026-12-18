@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-18T03:48:47.846Z",
+  "generatedAt": "2026-12-18T03:48:50.846Z",
   "items": [
     {
       "id": "tg-3",
@@ -8967,8 +8967,8 @@
       "id": "tg-144-30",
       "title": "Chico Mário - A Melodia da Liberdade",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/173.jpg",
+      "posterFile": "data/posters/173.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8976,15 +8976,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-31",
       "title": "COPAN: Cidade Vertical",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/174.jpg",
+      "posterFile": "data/posters/174.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8992,15 +8992,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-32",
       "title": "Desassossego",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/175.jpg",
+      "posterFile": "data/posters/175.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -9008,8 +9008,8 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-33",
