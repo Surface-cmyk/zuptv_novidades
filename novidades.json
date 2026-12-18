@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-18T03:48:55.946Z",
+  "generatedAt": "2026-12-18T03:48:59.250Z",
   "items": [
     {
       "id": "tg-3",
@@ -9095,8 +9095,8 @@
       "id": "tg-144-38",
       "title": "Elena",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/181.jpg",
+      "posterFile": "data/posters/181.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -9104,15 +9104,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-39",
       "title": "Em Reforma",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/182.jpg",
+      "posterFile": "data/posters/182.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -9120,15 +9120,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-40",
       "title": "Enquanto o Sol Se Põe",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/183.jpg",
+      "posterFile": "data/posters/183.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -9136,8 +9136,8 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-41",
