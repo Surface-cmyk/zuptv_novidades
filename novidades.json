@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-18T03:48:21.743Z",
+  "generatedAt": "2026-12-18T03:48:27.764Z",
   "items": [
     {
       "id": "tg-3",
@@ -8583,8 +8583,8 @@
       "id": "tg-144-6",
       "title": "O Menino e o Panda",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/149.jpg",
+      "posterFile": "data/posters/149.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8592,15 +8592,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-7",
       "title": "Os Campeões",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/150.jpg",
+      "posterFile": "data/posters/150.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8608,15 +8608,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-8",
       "title": "Os Crentes",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/151.jpg",
+      "posterFile": "data/posters/151.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8624,15 +8624,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-9",
       "title": "Outro Fiasco de Férias",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/152.jpg",
+      "posterFile": "data/posters/152.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8640,15 +8640,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-10",
       "title": "Primavera",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/153.jpg",
+      "posterFile": "data/posters/153.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8656,8 +8656,8 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-11",
