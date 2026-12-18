@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-18T03:48:43.549Z",
+  "generatedAt": "2026-12-18T03:48:47.846Z",
   "items": [
     {
       "id": "tg-3",
@@ -8887,8 +8887,8 @@
       "id": "tg-144-25",
       "title": "Anahy de las Misiones",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/168.jpg",
+      "posterFile": "data/posters/168.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8896,15 +8896,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-26",
       "title": "Antes do Azul",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/169.jpg",
+      "posterFile": "data/posters/169.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8912,15 +8912,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-27",
       "title": "Aqui é Flamengo",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/170.jpg",
+      "posterFile": "data/posters/170.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8928,15 +8928,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-28",
       "title": "As Aventuras de Pety",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/171.jpg",
+      "posterFile": "data/posters/171.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8944,15 +8944,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-29",
       "title": "Centaura",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/172.jpg",
+      "posterFile": "data/posters/172.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8960,8 +8960,8 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-30",
