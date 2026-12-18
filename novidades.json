@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-18T03:48:50.846Z",
+  "generatedAt": "2026-12-18T03:48:55.946Z",
   "items": [
     {
       "id": "tg-3",
@@ -9015,8 +9015,8 @@
       "id": "tg-144-33",
       "title": "Dias de Amor",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/176.jpg",
+      "posterFile": "data/posters/176.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -9024,15 +9024,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-34",
       "title": "Dias Felizes",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/177.jpg",
+      "posterFile": "data/posters/177.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -9040,15 +9040,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-35",
       "title": "Duas vezes depois de Maíra",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/178.jpg",
+      "posterFile": "data/posters/178.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -9056,15 +9056,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-36",
       "title": "E o Resto é Silêncio",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/179.jpg",
+      "posterFile": "data/posters/179.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -9072,15 +9072,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-37",
       "title": "El Chicano: O Mito",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/180.jpg",
+      "posterFile": "data/posters/180.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -9088,8 +9088,8 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-38",
