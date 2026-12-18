@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-18T03:47:22.422Z",
+  "generatedAt": "2026-12-18T03:48:16.781Z",
   "items": [
     {
       "id": "tg-3",
@@ -8498,6 +8498,1654 @@
       },
       "confidence": "baixa",
       "match": "poster-so"
+    },
+    {
+      "id": "tg-144",
+      "title": "A Season of Promises",
+      "type": "futebol",
+      "poster": "data/posters/143.jpg",
+      "posterFile": "data/posters/143.jpg",
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-144-2",
+      "title": "Hellcat",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-3",
+      "title": "Hershey",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-4",
+      "title": "Luta pelo Amanhã",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-5",
+      "title": "Motoqueiro",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-6",
+      "title": "O Menino e o Panda",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-7",
+      "title": "Os Campeões",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-8",
+      "title": "Os Crentes",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-9",
+      "title": "Outro Fiasco de Férias",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-10",
+      "title": "Primavera",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-11",
+      "title": "Return to Santa",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-12",
+      "title": "Sua Mãe, Sua Mãe, Sua Mãe",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-13",
+      "title": "Um Envolvimento Fatal: A História de Pamela Smart",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-14",
+      "title": "Um Segredo Mágico",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-15",
+      "title": "Uma Pitada de Açúcar",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-16",
+      "title": "A Bolsa ou a Vida",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-17",
+      "title": "A Caixa Mágica",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-18",
+      "title": "A Maçã e o Bicho da Maçã",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-19",
+      "title": "A Melhor Versão de Mim",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-20",
+      "title": "A Menininha",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-21",
+      "title": "A Mulher que Eu Era",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-22",
+      "title": "A Primeira Pedra",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-23",
+      "title": "A ProCura Que Vai Chegar",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-24",
+      "title": "Amor Sangue Dor",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-25",
+      "title": "Anahy de las Misiones",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-26",
+      "title": "Antes do Azul",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-27",
+      "title": "Aqui é Flamengo",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-28",
+      "title": "As Aventuras de Pety",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-29",
+      "title": "Centaura",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-30",
+      "title": "Chico Mário - A Melodia da Liberdade",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-31",
+      "title": "COPAN: Cidade Vertical",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-32",
+      "title": "Desassossego",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-33",
+      "title": "Dias de Amor",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-34",
+      "title": "Dias Felizes",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-35",
+      "title": "Duas vezes depois de Maíra",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-36",
+      "title": "E o Resto é Silêncio",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-37",
+      "title": "El Chicano: O Mito",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-38",
+      "title": "Elena",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-39",
+      "title": "Em Reforma",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-40",
+      "title": "Enquanto o Sol Se Põe",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-41",
+      "title": "Ernest Hemingway : quatre mariages et un enterrement",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-42",
+      "title": "Eu Não Sou Napoleão!",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-43",
+      "title": "Grandes Médicos",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-44",
+      "title": "Gritando!",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-45",
+      "title": "Ilegal",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-46",
+      "title": "Ivan",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-47",
+      "title": "Joana",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-48",
+      "title": "Juca",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-49",
+      "title": "Juventud drogada",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-50",
+      "title": "Juventude - 100 anos de Papada",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-51",
+      "title": "Marcado para a Morte",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-52",
+      "title": "Matilde Olha Para Trás",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-53",
+      "title": "Missão Berço Esplêndido",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-54",
+      "title": "Nas Asas da Pan Am",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-55",
+      "title": "O Jabuti e a Anta",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-56",
+      "title": "O Jardim Secreto",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-57",
+      "title": "O Veterano",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-58",
+      "title": "Os Amantes Passageiros",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-59",
+      "title": "Pluma forte",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-60",
+      "title": "Porto Alegre, Meu Canto no Mundo",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-61",
+      "title": "Próprio",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-62",
+      "title": "Sai de Baixo",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-63",
+      "title": "Santiago das Américas ou o Olho do Terceiro Mundo",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-64",
+      "title": "Sinfonia da Necrópole",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-65",
+      "title": "SNAP - A fotografia de Haruo Kaneko",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-66",
+      "title": "Tão Longe é Aqui",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-67",
+      "title": "The Legend of Frosty the Snowman",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-68",
+      "title": "There Are No Saints",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-69",
+      "title": "Time de Dois",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-70",
+      "title": "Transetropical",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-71",
+      "title": "Um Crime Entre Nós",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-72",
+      "title": "Um Natal Diferente",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-73",
+      "title": "Um Verão em Vênus",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-74",
+      "title": "Vai Melhorar",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-75",
+      "title": "Vinil",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-76",
+      "title": "Amizade Colorida",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-77",
+      "title": "Florescer na Escuridão",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-78",
+      "title": "Sunshine Girls",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-79",
+      "title": "Go Astro Boy Go!",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-80",
+      "title": "Hot Streets",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-81",
+      "title": "A Vingança de Yunchu (S01E12-E17)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-82",
+      "title": "Avisa Lá Que Eu Vou (S05E10)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-83",
+      "title": "Bad Monkey (S02E03)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-84",
+      "title": "Eternally Yours (S01E04)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-85",
+      "title": "Febre do Ouro: Freddy Dodge ao Resgate (S06E11)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-86",
+      "title": "Fool in love (S01E18)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-87",
+      "title": "Lei e Ordem Toronto: Intenção Criminal (S02E07)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-88",
+      "title": "Maxton Hall - O mundo entre nós (S03E03-E04)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-89",
+      "title": "NCIS: New York (S01E04)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-90",
+      "title": "O Ringue (S02E01-E05)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-91",
+      "title": "Only Murders in the Building (S06E03-E04)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-92",
+      "title": "Stick (S02E08)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-93",
+      "title": "Strike (S07E03-E05)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-94",
+      "title": "Tyler Perry’s Ruthless (S06E14)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-95",
+      "title": "Lá na Minha Terra (S01E30-E31)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-96",
+      "title": "Por Você (S01E103-E104)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-97",
+      "title": "Quem Ama Cuida (S01E179-E180)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-98",
+      "title": "MAO (S01E24-E26)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-99",
+      "title": "Programas de TV Atualizados",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-100",
+      "title": "Aeroporto: Área Restrita (S08E11-E12)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-101",
+      "title": "Beast Games (S03E01-E03)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-102",
+      "title": "Entre Fãs - Com Tiago Abravanel (S01E04)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
+    },
+    {
+      "id": "tg-144-103",
+      "title": "Harry Potter: Bruxos da Confeitaria (S03E04-E05)",
+      "type": "futebol",
+      "poster": null,
+      "posterFile": null,
+      "postedAt": "2026-12-18T03:48:15.000Z",
+      "expiresAt": "2026-12-18T09:48:15.000Z",
+      "validityHours": 6,
+      "source": {
+        "messageId": 144,
+        "date": "2026-12-18T03:48:15.000Z"
+      },
+      "confidence": "baixa",
+      "match": "titulo-so"
     }
   ]
 }
