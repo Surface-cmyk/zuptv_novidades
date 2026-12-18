@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-18T03:48:35.854Z",
+  "generatedAt": "2026-12-18T03:48:39.084Z",
   "items": [
     {
       "id": "tg-3",
@@ -8775,8 +8775,8 @@
       "id": "tg-144-18",
       "title": "A Maçã e o Bicho da Maçã",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/161.jpg",
+      "posterFile": "data/posters/161.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8784,15 +8784,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-19",
       "title": "A Melhor Versão de Mim",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/162.jpg",
+      "posterFile": "data/posters/162.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8800,15 +8800,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-20",
       "title": "A Menininha",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/163.jpg",
+      "posterFile": "data/posters/163.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8816,8 +8816,8 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-21",
