@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-18T03:48:32.364Z",
+  "generatedAt": "2026-12-18T03:48:35.854Z",
   "items": [
     {
       "id": "tg-3",
@@ -8727,8 +8727,8 @@
       "id": "tg-144-15",
       "title": "Uma Pitada de Açúcar",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/158.jpg",
+      "posterFile": "data/posters/158.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8736,15 +8736,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-16",
       "title": "A Bolsa ou a Vida",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/159.jpg",
+      "posterFile": "data/posters/159.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8752,15 +8752,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-17",
       "title": "A Caixa Mágica",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/160.jpg",
+      "posterFile": "data/posters/160.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8768,8 +8768,8 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-18",
