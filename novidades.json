@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-18T03:48:59.250Z",
+  "generatedAt": "2026-12-18T03:49:03.864Z",
   "items": [
     {
       "id": "tg-3",
@@ -9143,8 +9143,8 @@
       "id": "tg-144-41",
       "title": "Ernest Hemingway : quatre mariages et un enterrement",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/184.jpg",
+      "posterFile": "data/posters/184.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -9152,15 +9152,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-42",
       "title": "Eu Não Sou Napoleão!",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/185.jpg",
+      "posterFile": "data/posters/185.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -9168,15 +9168,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-43",
       "title": "Grandes Médicos",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/186.jpg",
+      "posterFile": "data/posters/186.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -9184,15 +9184,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-44",
       "title": "Gritando!",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/187.jpg",
+      "posterFile": "data/posters/187.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -9200,8 +9200,8 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-45",
