@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-18T03:48:27.764Z",
+  "generatedAt": "2026-12-18T03:48:32.364Z",
   "items": [
     {
       "id": "tg-3",
@@ -8663,8 +8663,8 @@
       "id": "tg-144-11",
       "title": "Return to Santa",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/154.jpg",
+      "posterFile": "data/posters/154.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8672,15 +8672,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-12",
       "title": "Sua Mãe, Sua Mãe, Sua Mãe",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/155.jpg",
+      "posterFile": "data/posters/155.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8688,15 +8688,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-13",
       "title": "Um Envolvimento Fatal: A História de Pamela Smart",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/156.jpg",
+      "posterFile": "data/posters/156.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8704,15 +8704,15 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-14",
       "title": "Um Segredo Mágico",
       "type": "futebol",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/157.jpg",
+      "posterFile": "data/posters/157.jpg",
       "postedAt": "2026-12-18T03:48:15.000Z",
       "expiresAt": "2026-12-18T09:48:15.000Z",
       "validityHours": 6,
@@ -8720,8 +8720,8 @@
         "messageId": 144,
         "date": "2026-12-18T03:48:15.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-144-15",
