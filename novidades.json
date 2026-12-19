@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-19T13:25:09.451Z",
+  "generatedAt": "2026-12-19T13:25:16.353Z",
   "items": [
     {
       "id": "tg-3",
@@ -10487,8 +10487,8 @@
       "id": "tg-189-5",
       "title": "4️⃣ Dia Ruim",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/194.jpg",
+      "posterFile": "data/posters/194.jpg",
       "postedAt": "2026-12-19T13:22:33.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -10496,15 +10496,15 @@
         "messageId": 189,
         "date": "2026-12-19T13:22:33.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-189-6",
       "title": "5️⃣ Daniel e a Fornalha Ardente",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/195.jpg",
+      "posterFile": "data/posters/195.jpg",
       "postedAt": "2026-12-19T13:22:33.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -10512,15 +10512,15 @@
         "messageId": 189,
         "date": "2026-12-19T13:22:33.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-189-7",
       "title": "6️⃣ Três Horas Para Viver",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/196.jpg",
+      "posterFile": "data/posters/196.jpg",
       "postedAt": "2026-12-19T13:22:33.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -10528,15 +10528,15 @@
         "messageId": 189,
         "date": "2026-12-19T13:22:33.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-189-8",
       "title": "7️⃣ Sing: Holiday Dance-Off",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/197.jpg",
+      "posterFile": "data/posters/197.jpg",
       "postedAt": "2026-12-19T13:22:33.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -10544,8 +10544,8 @@
         "messageId": 189,
         "date": "2026-12-19T13:22:33.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-189-9",
