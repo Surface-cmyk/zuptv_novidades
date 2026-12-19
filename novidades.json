@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-19T13:25:02.192Z",
+  "generatedAt": "2026-12-19T13:25:09.451Z",
   "items": [
     {
       "id": "tg-3",
@@ -10423,8 +10423,8 @@
       "id": "tg-189",
       "title": "TOP 10 Filmes Mais Assistidos Da Semana (11/12 - 18/12)",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/190.jpg",
+      "posterFile": "data/posters/190.jpg",
       "postedAt": "2026-12-19T13:22:33.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -10432,15 +10432,15 @@
         "messageId": 189,
         "date": "2026-12-19T13:22:33.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-189-2",
       "title": "Transação Perigosa 3",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/191.jpg",
+      "posterFile": "data/posters/191.jpg",
       "postedAt": "2026-12-19T13:22:33.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -10448,15 +10448,15 @@
         "messageId": 189,
         "date": "2026-12-19T13:22:33.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-189-3",
       "title": "Sobrevivênc.IA",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/192.jpg",
+      "posterFile": "data/posters/192.jpg",
       "postedAt": "2026-12-19T13:22:33.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -10464,15 +10464,15 @@
         "messageId": 189,
         "date": "2026-12-19T13:22:33.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-189-4",
       "title": "Quatro Homens e um Destino",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/193.jpg",
+      "posterFile": "data/posters/193.jpg",
       "postedAt": "2026-12-19T13:22:33.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -10480,8 +10480,8 @@
         "messageId": 189,
         "date": "2026-12-19T13:22:33.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-189-5",
