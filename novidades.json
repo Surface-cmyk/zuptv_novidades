@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-19T13:25:16.353Z",
+  "generatedAt": "2026-12-19T13:25:23.075Z",
   "items": [
     {
       "id": "tg-3",
@@ -10551,8 +10551,8 @@
       "id": "tg-189-9",
       "title": "8️⃣ O Assobiador",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/198.jpg",
+      "posterFile": "data/posters/198.jpg",
       "postedAt": "2026-12-19T13:22:33.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -10560,15 +10560,15 @@
         "messageId": 189,
         "date": "2026-12-19T13:22:33.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-189-10",
       "title": "9️⃣ Missão Resgate de Natal",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/199.jpg",
+      "posterFile": "data/posters/199.jpg",
       "postedAt": "2026-12-19T13:22:33.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -10576,15 +10576,15 @@
         "messageId": 189,
         "date": "2026-12-19T13:22:33.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-189-11",
       "title": "Marvel's Doctor Doom vs. Avengers",
       "type": "filme",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/200.jpg",
+      "posterFile": "data/posters/200.jpg",
       "postedAt": "2026-12-19T13:22:33.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -10592,15 +10592,15 @@
         "messageId": 189,
         "date": "2026-12-19T13:22:33.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-189-12",
       "title": "TOP 10 Séries Mais Assistidas Da Semana (11/12 - 18/12)",
       "type": "serie",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/201.jpg",
+      "posterFile": "data/posters/201.jpg",
       "postedAt": "2026-12-19T13:22:33.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -10608,8 +10608,8 @@
         "messageId": 189,
         "date": "2026-12-19T13:22:33.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-189-13",
