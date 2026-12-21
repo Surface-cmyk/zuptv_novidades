@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-21T11:26:00.339Z",
+  "generatedAt": "2026-12-21T11:26:03.802Z",
   "items": [
     {
       "id": "tg-3",
@@ -11502,6 +11502,86 @@
       "validityHours": null,
       "source": {
         "messageId": 254,
+        "date": "2026-12-21T11:25:59.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-255",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/255.jpg",
+      "posterFile": "data/posters/255.jpg",
+      "postedAt": "2026-12-21T11:25:59.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 255,
+        "date": "2026-12-21T11:25:59.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-256",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/256.jpg",
+      "posterFile": "data/posters/256.jpg",
+      "postedAt": "2026-12-21T11:25:59.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 256,
+        "date": "2026-12-21T11:25:59.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-257",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/257.jpg",
+      "posterFile": "data/posters/257.jpg",
+      "postedAt": "2026-12-21T11:25:59.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 257,
+        "date": "2026-12-21T11:25:59.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-258",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/258.jpg",
+      "posterFile": "data/posters/258.jpg",
+      "postedAt": "2026-12-21T11:25:59.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 258,
+        "date": "2026-12-21T11:25:59.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-259",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/259.jpg",
+      "posterFile": "data/posters/259.jpg",
+      "postedAt": "2026-12-21T11:25:59.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 259,
         "date": "2026-12-21T11:25:59.000Z"
       },
       "confidence": "baixa",
