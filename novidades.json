@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-22T10:37:08.176Z",
+  "generatedAt": "2026-12-22T10:37:11.263Z",
   "items": [
     {
       "id": "tg-3",
@@ -13671,8 +13671,8 @@
       "id": "tg-267",
       "title": "Lá na Minha Terra (S01E34-E35)",
       "type": "serie",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/268.jpg",
+      "posterFile": "data/posters/268.jpg",
       "postedAt": "2026-12-22T10:37:08.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -13680,15 +13680,15 @@
         "messageId": 267,
         "date": "2026-12-22T10:37:08.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-267-2",
       "title": "Por Você (S01E107-E108)",
       "type": "outro",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/269.jpg",
+      "posterFile": "data/posters/269.jpg",
       "postedAt": "2026-12-22T10:37:08.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -13696,15 +13696,15 @@
         "messageId": 267,
         "date": "2026-12-22T10:37:08.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-267-3",
       "title": "Quem Ama Cuida (S01E183-E184)",
       "type": "outro",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/270.jpg",
+      "posterFile": "data/posters/270.jpg",
       "postedAt": "2026-12-22T10:37:08.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -13712,8 +13712,8 @@
         "messageId": 267,
         "date": "2026-12-22T10:37:08.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-267-4",
