@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-22T11:46:09.743Z",
+  "generatedAt": "2026-12-22T11:46:13.600Z",
   "items": [
     {
       "id": "tg-3",
@@ -14254,6 +14254,70 @@
       "validityHours": null,
       "source": {
         "messageId": 292,
+        "date": "2026-12-22T11:45:55.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-293",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/293.jpg",
+      "posterFile": "data/posters/293.jpg",
+      "postedAt": "2026-12-22T11:45:55.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 293,
+        "date": "2026-12-22T11:45:55.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-294",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/294.jpg",
+      "posterFile": "data/posters/294.jpg",
+      "postedAt": "2026-12-22T11:45:55.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 294,
+        "date": "2026-12-22T11:45:55.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-295",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/295.jpg",
+      "posterFile": "data/posters/295.jpg",
+      "postedAt": "2026-12-22T11:45:55.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 295,
+        "date": "2026-12-22T11:45:55.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-296",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/296.jpg",
+      "posterFile": "data/posters/296.jpg",
+      "postedAt": "2026-12-22T11:45:55.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 296,
         "date": "2026-12-22T11:45:55.000Z"
       },
       "confidence": "baixa",
