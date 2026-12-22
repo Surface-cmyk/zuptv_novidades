@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-22T10:37:11.263Z",
+  "generatedAt": "2026-12-22T10:37:15.882Z",
   "items": [
     {
       "id": "tg-3",
@@ -13719,8 +13719,8 @@
       "id": "tg-267-4",
       "title": "Fool in love (S01E19-E20)",
       "type": "serie",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/271.jpg",
+      "posterFile": "data/posters/271.jpg",
       "postedAt": "2026-12-22T10:37:08.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -13728,15 +13728,15 @@
         "messageId": 267,
         "date": "2026-12-22T10:37:08.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-267-5",
       "title": "Joia Sagrada (S01E05-E06)",
       "type": "serie",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/272.jpg",
+      "posterFile": "data/posters/272.jpg",
       "postedAt": "2026-12-22T10:37:08.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -13744,15 +13744,15 @@
         "messageId": 267,
         "date": "2026-12-22T10:37:08.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-267-6",
       "title": "Aoashi (S02E09)",
       "type": "serie",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/273.jpg",
+      "posterFile": "data/posters/273.jpg",
       "postedAt": "2026-12-22T10:37:08.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -13760,15 +13760,15 @@
         "messageId": 267,
         "date": "2026-12-22T10:37:08.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-267-7",
       "title": "Black Clover (S02E12) [L]",
       "type": "serie",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/274.jpg",
+      "posterFile": "data/posters/274.jpg",
       "postedAt": "2026-12-22T10:37:08.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -13776,15 +13776,15 @@
         "messageId": 267,
         "date": "2026-12-22T10:37:08.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-267-8",
       "title": "Dragon Ball Super: Beerus (S01E11) [L]",
       "type": "anime",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/275.jpg",
+      "posterFile": "data/posters/275.jpg",
       "postedAt": "2026-12-22T10:37:08.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -13792,15 +13792,15 @@
         "messageId": 267,
         "date": "2026-12-22T10:37:08.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-267-9",
       "title": "Firefly Wedding (S01E08)",
       "type": "serie",
-      "poster": null,
-      "posterFile": null,
+      "poster": "data/posters/276.jpg",
+      "posterFile": "data/posters/276.jpg",
       "postedAt": "2026-12-22T10:37:08.000Z",
       "expiresAt": null,
       "validityHours": null,
@@ -13808,8 +13808,8 @@
         "messageId": 267,
         "date": "2026-12-22T10:37:08.000Z"
       },
-      "confidence": "baixa",
-      "match": "titulo-so"
+      "confidence": "media",
+      "match": "poster+titulo"
     },
     {
       "id": "tg-267-10",
