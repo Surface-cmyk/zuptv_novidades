@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channel": "@divulgacaodiversa",
-  "generatedAt": "2026-12-25T23:13:17.742Z",
+  "generatedAt": "2026-12-25T23:13:19.009Z",
   "items": [
     {
       "id": "tg-3",
@@ -14116,358 +14116,6 @@
       "match": "titulo-so"
     },
     {
-      "id": "tg-312",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/312.jpg",
-      "posterFile": "data/posters/312.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 312,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
-      "id": "tg-313",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/313.jpg",
-      "posterFile": "data/posters/313.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 313,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
-      "id": "tg-314",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/314.jpg",
-      "posterFile": "data/posters/314.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 314,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
-      "id": "tg-315",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/315.jpg",
-      "posterFile": "data/posters/315.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 315,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
-      "id": "tg-316",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/316.jpg",
-      "posterFile": "data/posters/316.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 316,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
-      "id": "tg-317",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/317.jpg",
-      "posterFile": "data/posters/317.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 317,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
-      "id": "tg-318",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/318.jpg",
-      "posterFile": "data/posters/318.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 318,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
-      "id": "tg-319",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/319.jpg",
-      "posterFile": "data/posters/319.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 319,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
-      "id": "tg-320",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/320.jpg",
-      "posterFile": "data/posters/320.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 320,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
-      "id": "tg-321",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/321.jpg",
-      "posterFile": "data/posters/321.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 321,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
-      "id": "tg-322",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/322.jpg",
-      "posterFile": "data/posters/322.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 322,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
-      "id": "tg-323",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/323.jpg",
-      "posterFile": "data/posters/323.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 323,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
-      "id": "tg-324",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/324.jpg",
-      "posterFile": "data/posters/324.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 324,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
-      "id": "tg-325",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/325.jpg",
-      "posterFile": "data/posters/325.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 325,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
-      "id": "tg-326",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/326.jpg",
-      "posterFile": "data/posters/326.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 326,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
-      "id": "tg-327",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/327.jpg",
-      "posterFile": "data/posters/327.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 327,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
-      "id": "tg-328",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/328.jpg",
-      "posterFile": "data/posters/328.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 328,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
-      "id": "tg-329",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/329.jpg",
-      "posterFile": "data/posters/329.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 329,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
-      "id": "tg-330",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/330.jpg",
-      "posterFile": "data/posters/330.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 330,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
-      "id": "tg-331",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/331.jpg",
-      "posterFile": "data/posters/331.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 331,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
-      "id": "tg-332",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/332.jpg",
-      "posterFile": "data/posters/332.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 332,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
-      "id": "tg-333",
-      "title": null,
-      "type": "outro",
-      "poster": "data/posters/333.jpg",
-      "posterFile": "data/posters/333.jpg",
-      "postedAt": "2026-12-25T23:12:51.000Z",
-      "expiresAt": null,
-      "validityHours": null,
-      "source": {
-        "messageId": 333,
-        "date": "2026-12-25T23:12:51.000Z"
-      },
-      "confidence": "baixa",
-      "match": "poster-so"
-    },
-    {
       "id": "tg-334",
       "title": null,
       "type": "outro",
@@ -14482,6 +14130,374 @@
       },
       "confidence": "baixa",
       "match": "poster-so"
+    },
+    {
+      "id": "tg-335",
+      "title": null,
+      "type": "outro",
+      "poster": "data/posters/335.jpg",
+      "posterFile": "data/posters/335.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 335,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "baixa",
+      "match": "poster-so"
+    },
+    {
+      "id": "tg-336",
+      "title": "TOP 10 Filmes Mais Assistidos Da Semana (18/12 - 25/12)",
+      "type": "filme",
+      "poster": "data/posters/312.jpg",
+      "posterFile": "data/posters/312.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-336-2",
+      "title": "Três Horas Para Viver",
+      "type": "filme",
+      "poster": "data/posters/313.jpg",
+      "posterFile": "data/posters/313.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-336-3",
+      "title": "Operação Teerã",
+      "type": "filme",
+      "poster": "data/posters/314.jpg",
+      "posterFile": "data/posters/314.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-336-4",
+      "title": "Escorpião",
+      "type": "filme",
+      "poster": "data/posters/315.jpg",
+      "posterFile": "data/posters/315.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-336-5",
+      "title": "4️⃣ O Gatola da Cartola",
+      "type": "filme",
+      "poster": "data/posters/316.jpg",
+      "posterFile": "data/posters/316.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-336-6",
+      "title": "5️⃣ The Chosen: Os Três Reis",
+      "type": "filme",
+      "poster": "data/posters/317.jpg",
+      "posterFile": "data/posters/317.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-336-7",
+      "title": "6️⃣ Se Eu Fosse Você 3",
+      "type": "filme",
+      "poster": "data/posters/318.jpg",
+      "posterFile": "data/posters/318.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-336-8",
+      "title": "7️⃣ Roubo pelos Mares 2",
+      "type": "filme",
+      "poster": "data/posters/319.jpg",
+      "posterFile": "data/posters/319.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-336-9",
+      "title": "8️⃣ 12 Encontros Antes do Natal",
+      "type": "filme",
+      "poster": "data/posters/320.jpg",
+      "posterFile": "data/posters/320.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-336-10",
+      "title": "9️⃣ Ray Gunn",
+      "type": "filme",
+      "poster": "data/posters/321.jpg",
+      "posterFile": "data/posters/321.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-336-11",
+      "title": "Kung Fu",
+      "type": "filme",
+      "poster": "data/posters/322.jpg",
+      "posterFile": "data/posters/322.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-336-12",
+      "title": "TOP 10 Séries Mais Assistidas Da Semana (18/12 - 25/12)",
+      "type": "serie",
+      "poster": "data/posters/323.jpg",
+      "posterFile": "data/posters/323.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-336-13",
+      "title": "Rauls",
+      "type": "filme",
+      "poster": "data/posters/324.jpg",
+      "posterFile": "data/posters/324.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-336-14",
+      "title": "Tulsa King",
+      "type": "filme",
+      "poster": "data/posters/325.jpg",
+      "posterFile": "data/posters/325.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-336-15",
+      "title": "Harry Potter",
+      "type": "filme",
+      "poster": "data/posters/326.jpg",
+      "posterFile": "data/posters/326.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-336-16",
+      "title": "4️⃣ Greys Anatomy",
+      "type": "filme",
+      "poster": "data/posters/327.jpg",
+      "posterFile": "data/posters/327.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-336-17",
+      "title": "5️⃣ Quem Ama Cuida",
+      "type": "filme",
+      "poster": "data/posters/328.jpg",
+      "posterFile": "data/posters/328.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-336-18",
+      "title": "6️⃣ Dexter: Ressurreição",
+      "type": "filme",
+      "poster": "data/posters/329.jpg",
+      "posterFile": "data/posters/329.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-336-19",
+      "title": "7️⃣ Noturno",
+      "type": "filme",
+      "poster": "data/posters/330.jpg",
+      "posterFile": "data/posters/330.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-336-20",
+      "title": "8️⃣ O Mentalista",
+      "type": "filme",
+      "poster": "data/posters/331.jpg",
+      "posterFile": "data/posters/331.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-336-21",
+      "title": "9️⃣ The Chosen: Os Escolhidos",
+      "type": "filme",
+      "poster": "data/posters/332.jpg",
+      "posterFile": "data/posters/332.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
+    },
+    {
+      "id": "tg-336-22",
+      "title": "Arcanjo Renegado",
+      "type": "filme",
+      "poster": "data/posters/333.jpg",
+      "posterFile": "data/posters/333.jpg",
+      "postedAt": "2026-12-25T23:12:51.000Z",
+      "expiresAt": null,
+      "validityHours": null,
+      "source": {
+        "messageId": 336,
+        "date": "2026-12-25T23:12:51.000Z"
+      },
+      "confidence": "media",
+      "match": "poster+titulo"
     }
   ]
 }
